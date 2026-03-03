@@ -18,7 +18,7 @@ public class Metodos {
                 
 
                 if(o.getCilindraje() > 900 && o.getCilindraje()<=1600){
-                   o.setPagoAnterior(15000); 
+                   o.setPagoAnterior(150000); 
                 }
                 else if (o.getCilindraje()>1600 && o.getCilindraje()<=2000 ){
                     o.setPagoAnterior(200000);
